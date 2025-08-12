@@ -1,5 +1,5 @@
 # 🚀 Intelligent IDE: We Code, You Chill!  
-# Google Girl Hackathon Project
+# Google Hackathon Project
 
 Welcome to **Intelligent IDE**, the next-gen **AI-powered** Integrated Development Environment designed to **supercharge** your coding experience! Whether you're debugging, collaborating, or just experimenting, this IDE has got your back.  
 
